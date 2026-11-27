@@ -1,4 +1,4 @@
-# Odoo Community Migration: 14.0 → 19.0 (OpenUpgrade & Windows)
+# Odoo Community Migration: 14.0 → 19.0 (OpenUpgrade, Windows & PyCharm)
 
 Guía técnica, scripts en PowerShell y bitácora de resolución de incidencias reales para migrar una base de datos de **Odoo Community Edition** paso a paso desde la versión **14.0 hasta la 19.0** utilizando **OCA/OpenUpgrade** en un entorno local **Windows + PostgreSQL**.
 
