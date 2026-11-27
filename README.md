@@ -168,5 +168,17 @@ Remove-Item "<RUTA_LOGS>\upgrade_<YY>.log" -ErrorAction SilentlyContinue
   ```
 * **Cambios funcionales verificados en UI:** Sustitución de `<tree>` por `<list>` y unificación de las columnas *Estado* y *Pago* en `account.move` (`status_in_payment`).
 
-### Salto 18.0 → 19.0 *(En curso)*
-* *(Pendiente de ejecutar sobre `Odoo-19_Migracion` en PostgreSQL 17).*
+### Salto 18.0 → 19.0
+* **Ejecución limpia sin incidencias:** Tras haber migrado el motor a **PostgreSQL 17** y normalizado las columnas `jsonb` y cuentas contables `l10n_es` en el salto a v18, la migración hacia **Odoo 19.0** (`migrate_18_to_19.ps1`) completó todos los módulos del núcleo estándar sin errores.
+* **Post-migración:** Verificación funcional en el cliente web (`http://localhost:8019`) y habilitación de módulos de terceros OCA en su rama `19.0` (como `web_responsive` de `OCA/web`).
+
+
+  
+## 👩‍💻 Autora
+
+**Lu Pinheiro**
+
+Desarrolladora Full Stack · Integración de Sistemas · Inteligencia Artificial
+
+**GitHub:** https://github.com/LucPinheiro
+
